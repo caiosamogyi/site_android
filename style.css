@@ -1,0 +1,180 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@font-face {
+    font-family: 'android';
+    src: url('fontes/idroid.otf') format('opentype');
+    font-weight: normal;
+}
+
+:root {
+    --cor0:#c5ebd6;
+    --cor1:#83e1ad;
+    --cor2:#3ddc84;
+    --cor3:#2fa866;
+    --cor4:#1a5c37;
+    --cor5:#063d1e;
+
+    --fonte-padrao: Arial, Verdana, Helvetica, sans-serif;
+    --fonte-destaque: 'Bebas Neue', sans-serif;
+    --fonte-android: 'android', sans-serif;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: var(--fonte-padrao);
+    background-color: var(--cor0);
+}
+a.externo::after {
+    content: '\00A0\1F517';
+}
+
+main p {
+    text-align: justify;
+    margin: 15px 0px 15px 0px;
+    text-indent: 30px;
+    line-height: 2em;
+    font-size: 1em;
+}
+main strong {
+    color: var(--cor4);
+    font-weight: bold;
+}
+
+header {
+    padding-top: 30px;
+    text-align: center;
+    min-height: 140px;
+    background-image: linear-gradient(to bottom , var(--cor3), var(--cor5));
+}
+header > h1 {
+    font-weight: normal;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.171);
+    margin-bottom: 15px;
+    font-family: var(--fonte-destaque);
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: white;
+}
+header > p {
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.171);
+    padding-left: 10px;
+    padding-right: 10px;
+    margin: auto;
+    max-width: 500px;
+    font-size: 1.2em;
+    font-family: var(--fonte-padrao);
+    color: white;
+}
+nav {
+    padding: 10px;
+    box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.275);
+    background-color: var(--cor5);
+}
+nav > a {
+    transition-duration: .3s;
+    border-radius: 5px;
+    font-weight: bold;
+    color: var(--cor0);
+    padding: 10px;
+    text-decoration: none;
+
+}
+nav > a:hover {
+    background-color: var(--cor3);
+    color: var(--cor5);
+}
+main a {
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--cor5);
+}
+main a:hover {
+    text-decoration: underline;
+    color: var(--cor4);
+}
+main {
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.346);
+    padding: 20px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    margin: auto;
+    margin-bottom: 30px;
+    min-width: 300px;
+    max-width: 1000px;
+    background-color: white;
+}
+main img {
+    width: 100%;
+}
+main h1 {
+    font-size: 1.8em;
+    font-weight: normal;
+    font-family: var(--fonte-android);
+    color: var(--cor5);
+}
+main h2 {
+    font-weight: normal;
+    text-indent: 10px;
+    background-image: linear-gradient(to right, var(--cor1), transparent);
+    font-size: 1.3em;
+    color: var(--cor5);
+    font-family: var(--fonte-android);
+}
+aside {
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.183);
+    padding: 10px;
+    border-radius: 10px;
+    background-color: var(--cor1);
+}
+aside > ul {
+    list-style-type: '\2714\00A0';
+    columns: 2;
+    list-style-position: inside;
+}
+aside > h3 {
+    padding: 10px;
+    border-radius: 10px 10px 0px 0px;
+    background-color: var(--cor5);
+    color: white;
+    margin: -10px -10px 0px -10px;
+}
+footer {
+    font-size: 0.9em;
+    text-align: center;
+    background-color: var(--cor5);
+    color: white;
+}
+footer a {
+    text-decoration: none;
+    color: var(--cor3);
+}
+footer a:hover {
+    text-decoration: underline;
+    color: var(--cor3);
+}
+main img.pequena {
+        max-width: 350px;
+        margin: auto;
+        display: block;
+}
+div.video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin: 0px -20px 30px -20px;
+    background-color: var(--cor6);
+}
+
+#social {
+    padding: 10px;
+    padding: 10px;
+    list-style-position: inside;
+    text-align: center;
+}
